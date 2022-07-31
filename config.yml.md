@@ -1,9 +1,11 @@
 ```yaml
 # Should plugin display debug messages ?
 debug: false
-# Block Handler name. Block Handler is used to handle which blocks should be broken by explosion of bomb.
+# Block Handler is used to handle which blocks should be broken by explosion of bomb.
+# Available block handlers: https://github.com/Drawethree/UltraBombs/wiki/Setup#available-block-handlers
 block_handler: dev.drawethree.ultrabombs.handler.block.impl.DefaultBlockHandler
-# Sell Handler name. Sell Handler is used to automatically handle selling of broken blocks (previous filtered by Block Handler)
+# Sell Handler is used to automatically handle selling of broken blocks (previous filtered by Block Handler)
+# Available sell handlers: https://github.com/Drawethree/UltraBombs/wiki/Setup#available-sell-handlers
 sell_handler: dev.drawethree.ultrabombs.handler.sell.impl.DefaultSellHandler
 # All bomb types
 bombs:
