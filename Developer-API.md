@@ -1,5 +1,5 @@
 # API
-[![API VERSION](https://jitpack.io/v/Drawethree/UltraBombsPI.svg)](https://jitpack.io/#Drawethree/UltraBombsAPI)
+[![API VERSION](https://jitpack.io/v/Drawethree/UltraBombsAPI.svg)](https://jitpack.io/#Drawethree/UltraBombsAPI)
 
 Replace the **VERSION** with current latest release.
 ***
