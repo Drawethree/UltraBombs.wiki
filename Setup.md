@@ -16,7 +16,7 @@
 
 # Available Block Handlers
 * **dev.drawethree.ultrabombs.handler.block.impl.DefaultBlockHandler** - Default block handler, allows breaking of blocks from bombs everywhere.
-* **dev.drawethree.ultrabombs.handler.block.impl.JMPBlockHandler** - Allows breaking of blocks from bombs only in JetsPrisonMines mines.
+* **dev.drawethree.ultrabombs.handler.block.impl.JPMBlockHandler** - Allows breaking of blocks from bombs only in JetsPrisonMines mines.
 * **dev.drawethree.ultrabombs.handler.block.impl.UPCBlockHandler** - Allows breaking of blocks from bombs only in UltraPrisonCore mines.
 * **dev.drawethree.ultrabombs.handler.block.impl.WorldGuardBlockHandler** - Allows breaking of bombs only in regions with flag "bombs-allow" set to 'ALLOW'. 
 
