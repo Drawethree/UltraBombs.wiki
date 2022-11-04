@@ -7,6 +7,8 @@ block_handler: dev.drawethree.ultrabombs.handler.block.impl.DefaultBlockHandler
 # Sell Handler is used to automatically handle selling of broken blocks (previous filtered by Block Handler)
 # Available sell handlers: https://github.com/Drawethree/UltraBombs/wiki/Setup#available-sell-handlers
 sell_handler: dev.drawethree.ultrabombs.handler.sell.impl.DefaultSellHandler
+# Cooldown in seconds between throwing another bomb
+bomb-throw-cooldown: 3
 # All bomb types
 bombs:
   # Bomb type name
@@ -115,6 +117,7 @@ messages:
   no_permission: "&c&lBOMBS &8» &cInsufficient permissions!"
   invalid_usage: "&c&lBOMBS &8» &cInvalid usage!"
   items_sold: "&c&lBOMBS &8» &7Items auto-sold for &e${price}&7."
+  cooldown: "&c&lBOMBS &8» &cYou can drop next bomb in %time% seconds."
 # Default sell prices used by dev.drawethree.ultrabombs.handler.sell.impl.DefaultSellHandler
 sell_prices:
   COBBLESTONE: 50.0
